@@ -4,6 +4,10 @@
 
 # Token Launch Radar — radar-3
 
+**[▶ Open Token Launch Radar — radar-3 in your browser](https://usb-star001.github.io/token-radar-02/)** — no install, works on phone and desktop.
+
+[![Token Launch Radar — radar-3 cover](screenshots/1-board.png)](https://usb-star001.github.io/token-radar-02/)
+
 A radar for pre-token protocols: which ones record no token yet, how much implied value
 a token would carry, and whether farming each one is worth the cost.
 
